@@ -43,7 +43,7 @@ This is the primary cmdlet in this script module. It accepts an XPath `-Filter` 
 
 `$tjones.MobilePhone;`
 
-`$tjones.Set( 'MobilePhone', '000-000-0000' );`
+`$tjones.SetAttribute( 'MobilePhone', '000-000-0000' );`
 
 `$tjones.MobilePhone;`
 
